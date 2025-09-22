@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Bradley Lauweres</h1>
-<h3 align="center">A passionate Software Developer from Belgium</h3>
+<h3 align="center">A Software Engineer From Belgium</h3>
 
 <br/>
 <div align="center"><img height="180" width="350" src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif" /></div>
 <br/>
 
-<p align="center">Hi, You're average Nerd here 🤓. I'm currently a C#/.Net Developer  <br/>
-Chasing the dream to become a Game Dev 🎮.</p>
+<p align="center">Hi ,Driven by curiosity, I code mostly in C# and C++ <br/>
+Currently sharpening my skills in game and software development</p>
 
 <h1 align="center">✌ Connect Me</h1> 
 <p align="center">
