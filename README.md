@@ -1,50 +1,23 @@
-<h1 align="center">Hi 👋, I'm Bradley Lauweres</h1>
-<h3 align="center">A Software Engineer From Belgium</h3>
+### oh, hey
 
-<br/>
-<div align="center"><img height="180" width="350" src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif" /></div>
-<br/>
+i work in tech or something. programming is alright i guess. mostly just here to keep my scripts out of OneDrive and pretend i know what i'm doing with version control.
 
-<p align="center">Hi ,Driven by curiosity, I code mostly in C# and C++ <br/>
-Currently sharpening my skills in game and software development</p>
+#### what i actually do
+- write code until it works, then immediately stop looking at it
+- read way too much about software architecture, debate the trade-offs, and then just do the simplest thing anyway
+- migrate old folders into git repos and call it a productive afternoon
+- occasionally spend an unreasonable amount of time modeling real-world stuff in 3D instead of touching grass
 
-<h1 align="center">✌ Connect Me</h1> 
-<p align="center">
-<a href="https://www.linkedin.com/in/bradley-lauweres-b00921239/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="50" width="50" style="padding-right:10px;" /></a>
-<a href="https://www.instagram.com/bradley.lauweres/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="simplified_learner" height="50" width="50" style="padding-right:10px;" /></a>
-<a href="https://www.facebook.com/bradley.lauweres.9/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-plain.svg" height="50" width="50" style="padding-right:10px;" /></a>
-</p>
+#### tools / stack
+i use whatever gets the job done without annoying me too much. mostly c++ , python, git, a decent amount of trial and error, and closing 47 browser tabs the second something finally compiles.
 
-<h1 align="center">🛠 Languages & Tools</h1> 
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-line.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original-wordmark.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original-wordmark.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-<img align="left" alt="CSharp" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xamarin/xamarin-original.svg">
-<br/>
+#### what you'll find here
+mostly utility scripts, random experiments, and half-finished ideas that seemed really important at 11pm. some of it might even work on the first try. no promises.
 
-#
+#### current status
+- trying to keep things simple
+- avoiding unnecessary abstractions
+- probably refactoring something that didn't need to be refactored
 
-<!--
-**BradleyLauweres/BradleyLauweres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning C++
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### contact
+if you need something, open an issue. or don't. i'll probably see it eventually.
